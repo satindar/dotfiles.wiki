@@ -1,0 +1,1 @@
+* [Git ready](http://gitready.com/) http://gitready.com/ (site on common git tasks)
