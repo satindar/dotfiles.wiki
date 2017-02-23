@@ -1,6 +1,8 @@
 * [Vimscript The Hard Way](http://learnvimscriptthehardway.stevelosh.com/)
 
 # Basics
+- pasting `:set paste` will turn off messy auto format for pasting (should set leader command from Orenstein's dotfiles)
+
 - `A` to append at end of line
 - `e` moves to the end of the word
 - `b` move back a word
