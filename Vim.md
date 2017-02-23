@@ -1,4 +1,38 @@
 * [Vimscript The Hard Way](http://learnvimscriptthehardway.stevelosh.com/)
 
 # Basics
-- hjh
+- `A` to append at end of line
+- `e` moves to the end of the word
+- `b` move back a word
+- `f` to find character, `t` to move until it, `;` to repeat, `,` to repeat backward (F and B to move backward)
+- `CTRL-R` undo the undos
+
+- `G` moves to bottom of file
+- `17 G` go to line 17
+- `gg` moves to the start of the file
+- `CTRL-G`gives file and position info
+- `H`igh, `M`edium, `L`ow to move within viewport
+
+
+- `/` + `[search term]` searches for the term. Use `?` to move backwards. `n` to search for next instance in same direc, `N` to go the opposite. `CTRL-O` to go to older position. `CTRL-I` for newer.
+- `%` on a bracket moves to the matching bracket
+- `:set ic` for case insensitive search
+  - 'ic' 'ignorecase' ignore upper/lower case when searching
+  - 'is' 'incsearch'  show partial matches for a search phrase
+  - 'hls' 'hlsearch' highlight all matching phrases
+  - Prepend "no" to switch an option off:   :set noic
+
+- `:s/old/new/g` substitution on the same line `#,#s/old/new/g` between lines
+- `:%s/old/new/g` for the entire file, `:%s/old/new/gc` entire file with prompt
+
+- `:!` for external shell commands
+- visually select text then `:w [filename]` to write that text to that same file.
+- `:r [filename]` to put contents of another file into current one
+
+- `O` opens a line above the cursor, `o` opens below
+- `R` replace until escape
+
+- `:help` and `CTRL-W` to jump windows `:q` to escape help mode
+
+- Completion: tab to complete, `CTRL-D` to show possibilities based on partial entry
+
