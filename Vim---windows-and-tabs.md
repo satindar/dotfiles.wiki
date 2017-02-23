@@ -17,4 +17,20 @@ Moving Between Windows
 <C-w>=	Equalize the width and height of all windows
 ```
 
+Position Buffer Within Window
+```
+zz	Center the current line within the window
+zt	Bring the current line to the top of the window
+zb	Bring the current line to the bottom of the window
+```
+
+Window Tabs
+```
+:tabnew	Open a new tab
+:tabedit <filename>	Edit the file with the provided name in a new tab
+gt	Go to next tab (wraps around to beginning)
+gT	Go to previous tab (wraps around to end)
+<C-w>T	Break the current window out to a new tab
+```
+
 
