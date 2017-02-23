@@ -36,3 +36,15 @@
 
 - Completion: tab to complete, `CTRL-D` to show possibilities based on partial entry
 
+- `<` and `>` to indent/unindent. `=` to reformat a line
+- `d/world` delete to "world"
+
+Text Objects `:h text-objects`
+iw, aw	"inner word", "a word" (a word includes the space)
+ip, ap	"inner paragraph", "a paragraph" ("a" includes the newline)
+i), a)	"inner parenthesis", "a parenthesis" (includes the parens)
+i', a'	"inner single quote", "a single quote" (includes the quotes)
+i", a"	"inner double quote", "a double quote" (includes the quotes)
+it, at	"inner tag", "a tag" (includes the open and closing tag) ??????????????????
+
+
