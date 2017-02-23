@@ -1,4 +1,4 @@
 * [Vimscript The Hard Way](http://learnvimscriptthehardway.stevelosh.com/)
 
-* Basics
+# Basics
 - hjh
