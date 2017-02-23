@@ -33,4 +33,5 @@ gT	Go to previous tab (wraps around to end)
 <C-w>T	Break the current window out to a new tab
 ```
 
-
+- `CTRL-V` is visual block mode (change a column of text)
+- In visual mode use `A` to append to end of all lines selected
