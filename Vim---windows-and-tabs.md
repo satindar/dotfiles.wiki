@@ -4,6 +4,7 @@ Opening Windows
 :vnew [filename]	Open a new window beside the current window
 :split <filename>	Edit the specified file in new window above the current window
 :vsplit <filename>	Edit the specified file in new window beside the current window
+:only              Close all splits other than current
 ```
 
 Moving Between Windows
@@ -35,3 +36,4 @@ gT	Go to previous tab (wraps around to end)
 
 - `CTRL-V` is visual block mode (change a column of text)
 - In visual mode use `A` to append to end of all lines selected
+
