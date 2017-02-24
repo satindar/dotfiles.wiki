@@ -2,6 +2,9 @@
 - open vimrc with `:e $MYVIMRC`
 - `browse set` to view list of options to set
 
+- `:map! <F5> 'Hello world'<CR>` map! works in insert and normal mode ?(i think)
+- `:noremap <Leader>` <Leader>,` this is non-recursive
+
 - Autocommands
 ```
 " Bind `q` to close the buffer for help files
