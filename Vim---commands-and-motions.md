@@ -24,6 +24,13 @@
   - 'hls' 'hlsearch' highlight all matching phrases
   - Prepend "no" to switch an option off:   :set noic
 
+```
+set hlsearch #maybe set as leader command
+nmap <leader>h :nohlsearch<cr>
+```
+set smartcase
+lookup how to look at search history
+
 - `:s/old/new/g` substitution on the same line `#,#s/old/new/g` between lines
 - `:%s/old/new/g` for the entire file, `:%s/old/new/gc` entire file with prompt
 
