@@ -76,3 +76,4 @@ Netrw
 <cr> # moves into a directory
 ```
 
+Greplace plugin for better find and replace features
