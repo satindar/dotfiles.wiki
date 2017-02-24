@@ -49,11 +49,13 @@ lookup how to look at search history
 - `d/world` delete to "world"
 
 Text Objects `:h text-objects`
+```
 iw, aw	"inner word", "a word" (a word includes the space)
 ip, ap	"inner paragraph", "a paragraph" ("a" includes the newline)
 i), a)	"inner parenthesis", "a parenthesis" (includes the parens)
 i', a'	"inner single quote", "a single quote" (includes the quotes)
 i", a"	"inner double quote", "a double quote" (includes the quotes)
 it, at	"inner tag", "a tag" (includes the open and closing tag) ??????????????????
-
+```
+`W` splits words by whitespace rather than by character (the default behavior)
 
