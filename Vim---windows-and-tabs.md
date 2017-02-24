@@ -37,3 +37,4 @@ gT	Go to previous tab (wraps around to end)
 - `CTRL-V` is visual block mode (change a column of text)
 - In visual mode use `A` to append to end of all lines selected
 
+`:windo` command ???
